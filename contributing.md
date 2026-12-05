@@ -199,7 +199,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Red Dead Redemption 2 · Updated 2026-12-04 · Shared under the MIT License*
+*Red Dead Redemption 2 · Updated 2026-12-05 · Shared under the MIT License*
 
 
-Updated 2026-12-04.
+Updated 2026-12-05.
